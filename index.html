@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio website powered by a JSON data file.">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <a class="brand" id="brand" href="#home">Portfolio</a>
+      <button class="theme-toggle" id="theme-toggle" type="button">Light mode</button>
+    </div>
+
+    <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <button class="nav-close" id="nav-close" type="button">Close</button>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Loading and error feedback -->
+  <div class="container">
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+  </div>
+
+  <main id="main" hidden>
+    <section class="view hero container" id="home" aria-labelledby="hero-name">
+      <article class="hero-card">
+        <figure class="hero-figure">
+          <img id="hero-image" src="" alt="" width="600" height="750">
+        </figure>
+        <div class="hero-text">
+          <p class="hero-role" id="hero-role"></p>
+          <h1 id="hero-name"></h1>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <a class="button" id="hero-cta" href="#projects"></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="view section container" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="about-grid" id="about-content"></div>
+    </section>
+
+    <section class="view section container" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skills-grid" id="skills-list"></div>
+    </section>
+
+    <section class="view section container" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="project-grid" id="project-list"></div>
+    </section>
+
+    <section class="view section container" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div class="education-grid" id="education-list"></div>
+    </section>
+
+    <section class="view section container" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div class="contact-grid" id="contact-content"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="pager-link" id="pager-prev" href="#home" hidden></a>
+      <p id="footer-text"></p>
+      <a class="pager-link" id="pager-next" href="#about" hidden></a>
+    </div>
+  </footer>
+
+</body>
+</html>

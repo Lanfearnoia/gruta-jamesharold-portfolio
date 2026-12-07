@@ -1,0 +1,75 @@
+{
+  "personalInfo": {
+    "fullName": "James Harold Gruta",
+    "title": "BSIT 3rd Year Student",
+    "tagline": "One step at a time.",
+    "email": "jamesperas02@gmail.com",
+    "location": "Philippines",
+    "profileImage": {
+      "src": "profile-image.jpg",
+      "alt": "Portrait placeholder of James Harold Gruta, a third-year Information Technology student"
+    },
+    "cta": {
+      "label": "View my projects",
+      "url": "#projects"
+    },
+    "about": {
+      "paragraphs": [
+        "Hi! I am a 3rd year Information Technology student who loves learning new things and exploring new ideas. I enjoy improving my skills and building simple projects one step at a time."
+      ],
+      "interests": ["Web development", "Chemistry", "Tennis"],
+      "goals": "I want to keep learning, improve my skills step by step, and become a web developer in the future."
+    },
+    "contactIntro": "I am open to internships, collaborations, and feedback on my work. The quickest way to reach me is by email."
+  },
+  "socialLinks": [
+    { "name": "GitHub", "url": "https://github.com/Lanfearnoia", "handle": "@Lanfearnoia" },
+    { "name": "Instagram", "url": "https://instagram.com/gigiimeowk", "handle": "@gigiimeowk" },
+    { "name": "Facebook", "url": "https://www.facebook.com/jamesharold17", "handle": "jamesharold17" }
+  ],
+  "skills": [
+    { "category": "Web Development", "items": ["HTML5", "CSS3", "JavaScript"] },
+    { "category": "Tools", "items": ["PostgreSQL", "GitHub", "Visual Studio Code"] },
+    { "category": "Soft Skills", "items": ["Time Management", "Communication", "Teamwork"] }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "period": "2024 – Present",
+      "description": "Coursework includes web systems, programming fundamentals, database management, and networking. Active member of the student IT organization."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "Science Techology Engineering and Mathematics (STEM) Strand",
+      "period": "2022 – 2024",
+      "description": "Completed stem subjects such as biology, chemistry, and media information literacy. Graduated with honors."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Interactive Calculator",
+      "description": "A simple calculator that performs basic arithmetic operations. Data is held in memory and the page updates without reloading.",
+      "image": "calculator.png",
+      "imageAlt": "Placeholder image for the Interactive Calculator project",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://lanfearnoia.github.io/javascript-calculator/"
+    },
+    {
+      "title": "Student Record Viewer",
+      "description": "A simple web application for viewing and managing student records. It allows users to search, filter, and display student information.",
+      "image": "student-record-viewer.png",
+      "imageAlt": "Placeholder image for the Student Record Viewer project",
+      "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
+      "link": "https://lanfearnoia.github.io/student-record-viewer/"
+    },
+    {
+      "title": "Student Grade Management System",
+      "description": "A web application for managing student grades. It allows users to input, update, and view student grades.",
+      "image": "student-grade-management-system.png",
+      "imageAlt": "Placeholder image for the Student Grade Management System project",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://lanfearnoia.github.io/student-grade-management-system/"
+    }
+  ]
+}
