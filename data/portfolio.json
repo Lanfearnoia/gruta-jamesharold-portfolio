@@ -50,7 +50,7 @@
     {
       "title": "Interactive Calculator",
       "description": "A simple calculator that performs basic arithmetic operations. Data is held in memory and the page updates without reloading.",
-      "image": "calculator.png",
+      "image": "images/calculator.png",
       "imageAlt": "Placeholder image for the Interactive Calculator project",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://lanfearnoia.github.io/javascript-calculator/"
@@ -58,7 +58,7 @@
     {
       "title": "Student Record Viewer",
       "description": "A simple web application for viewing and managing student records. It allows users to search, filter, and display student information.",
-      "image": "student-record-viewer.png",
+      "image": "images/student-record-viewer.png",
       "imageAlt": "Placeholder image for the Student Record Viewer project",
       "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
       "link": "https://lanfearnoia.github.io/student-record-viewer/"
@@ -66,7 +66,7 @@
     {
       "title": "Student Grade Management System",
       "description": "A web application for managing student grades. It allows users to input, update, and view student grades.",
-      "image": "student-grade-management-system.png",
+      "image": "images/student-grade-management-system.png",
       "imageAlt": "Placeholder image for the Student Grade Management System project",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://lanfearnoia.github.io/student-grade-management-system/"
